@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # CompTox-ToxCast-mixtures
 
 Development of Mathematical New Approach Methods to Assess Chemical Mixtures
